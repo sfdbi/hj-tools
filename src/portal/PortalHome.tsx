@@ -58,10 +58,10 @@ const TOOLS: ToolCard[] = [
   {
     key: 'office',
     name: '个人办公工具集',
-    desc: '日常办公小工具：正反桌签批量生成（逐个输入或 TXT 批量导入名单，一键输出 Word / PDF），栏目内设独立密码。',
+    desc: '',
     icon: '🖨️',
     path: '/office',
-    tags: ['座签生成', '批量导入', '独立密码'],
+    tags: [],
   },
   { key: 'slot-4', name: '预留工具窗口', desc: '后续工具将部署于此，敬请期待。', icon: '🗂️' },
 ];
@@ -118,6 +118,7 @@ export default function PortalHome() {
                   </div>
                   <p className="mb-4 text-xs leading-5 text-slate-300">{t.desc}</p>
                   <div className="flex items-center gap-1.5">
+                    {t.desc === '' && <span className="text-[11px] text-slate-500">密码进入</span>}
                     {t.tags?.map((tag) => (
                       <span key={tag} className="rounded bg-[#1a4a74] px-2 py-0.5 text-[10px] text-slate-300">
                         {tag}
