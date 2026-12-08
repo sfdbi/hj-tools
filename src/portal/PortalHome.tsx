@@ -55,6 +55,14 @@ const TOOLS: ToolCard[] = [
       'https://github.com/sfdbi/hj-tools/releases/download/hadcp-v0.2.4.2/HADCP-Setup-0.2.4.2.exe',
   },
   // 预留窗口：后续工具在此追加
+  {
+    key: 'office',
+    name: '个人办公工具集',
+    desc: '日常办公小工具：正反桌签批量生成（逐个输入或 TXT 批量导入名单，一键输出 Word / PDF），栏目内设独立密码。',
+    icon: '🖨️',
+    path: '/office',
+    tags: ['座签生成', '批量导入', '独立密码'],
+  },
   { key: 'slot-4', name: '预留工具窗口', desc: '后续工具将部署于此，敬请期待。', icon: '🗂️' },
 ];
 

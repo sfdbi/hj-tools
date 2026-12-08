@@ -6,6 +6,9 @@ import RatingTool from '@/tools/rating/RatingTool';
 import FlowTool from '@/tools/flow/FlowTool';
 import AttendanceTool from '@/tools/attendance/AttendanceTool';
 import HadcpTool from '@/tools/hadcp/HadcpTool';
+import OfficeGate from '@/tools/office/OfficeGate';
+import OfficeHome from '@/tools/office/OfficeHome';
+import SignTool from '@/tools/office/SignTool';
 
 export default function App() {
   return (
@@ -16,6 +19,22 @@ export default function App() {
         <Route path="/flow-discharge" element={<FlowTool />} />
         <Route path="/attendance" element={<AttendanceTool />} />
         <Route path="/hadcp" element={<HadcpTool />} />
+        <Route
+          path="/office"
+          element={
+            <OfficeGate>
+              <OfficeHome />
+            </OfficeGate>
+          }
+        />
+        <Route
+          path="/office/sign"
+          element={
+            <OfficeGate>
+              <SignTool />
+            </OfficeGate>
+          }
+        />
         <Route path="*" element={<PortalHome />} />
       </Routes>
     </PasswordGate>
